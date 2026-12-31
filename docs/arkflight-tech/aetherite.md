@@ -75,6 +75,8 @@ It converts spell power into a force the engine can regulate and direct. It help
 
 Without aetherite, an Arkengine may still look complete, but it is only a machine-shaped corpse.
 
+Dock apprentices learn to tell two kinds of glass apart by holding them up to a lamp. In the black core, colors move beneath the surface as it stores and releases magic. Light passes through the blue [Skyglass](skyglass.md) in the keel. That crystal is refined levstone, and it answers the core’s measured pulses by lifting the hull.
+
 ## Mining and Extraction
 
 Aetherite extraction is dangerous.

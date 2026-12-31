@@ -80,6 +80,8 @@ The resonance cage keeps the engine's magical frequency aligned with the ship, r
 
 When a resonance cage falls out of tune, the ship may drift off route, shudder violently, or attract things better left alone.
 
+The cage also sets the interval between the magical pulses sent to the [Skyglass array](skyglass.md) along the keel. Each section must answer the lifting harmonic in time with its neighbours. When a ship lists in still air, the engineer checks the timing before calling for more power.
+
 ### 5. Mana Crystal Stabilizers
 
 Crystals mounted around the engine to smooth sudden surges of magical pressure.

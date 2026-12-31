@@ -39,6 +39,12 @@ Stormglass influence is strongest at the Grand Docks, shipyards, drydocks, Noble
 
 Children receive a First Hammer and are expected to make something useful before adulthood. Failed inventions are preserved as lessons.
 
+## The Cup in the Ceiling
+
+Young Stormglass makers often use their First Hammer to build a brass cradle for the [Skyglass test](../arkflight-tech/skyglass.md#the-first-hammer-test). Raising a cup of water earns a nod. Bringing it down without spilling earns applause. Guests who ask about the cup lodged overhead in the model hall are told that its maker went on to design siege weapons.
+
+The blue glass worn at court recalls a family story about lightning striking a stock of levstone. Whether that storm gave the house its name depends on which relative is telling [the story](../arkflight-tech/skyglass.md#the-stormglass-account).
+
 ## Common Saying
 
 > The void does not forgive sloppy work.

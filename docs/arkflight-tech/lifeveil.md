@@ -99,6 +99,8 @@ Common Veilkeeper tools include:
 - Purity charms
 - Emergency veil patches
 
+At the Grand Docks, the Engineer’s call of “Keel clear!” means the [Skyglass array](skyglass.md) has lifted the ship from its blocks. The pilot waits for a second call. Only when the Veilwarden has checked the lattice, pressure and air along the hull will the crew hear “Airskin sound!” and cast off.
+
 ## Air and Renewal
 
 Lifeveil air is not infinite.

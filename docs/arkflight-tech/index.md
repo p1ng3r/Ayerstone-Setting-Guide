@@ -9,7 +9,7 @@ Civilization survives because ships can cross the Void. Those ships rely on Arke
 - **Arkengines** - distributed arcane-industrial engine systems that power void-capable ships.
 - **Aetherite** - black oil-slick mineral used in cores, resonance systems, and advanced magical machinery.
 - **Lifeveil** - the breathable protective envelope surrounding Arkflight vessels.
-- **Levstone** - unstable lifting stone used in elevators, ship systems, cargo work, and city infrastructure.
+- **[Levstone and Skyglass](skyglass.md)** — raw lifting stone powers city hoists. Its refined blue form answers the Arkengine’s lifting harmonic and carries a ship’s weight.
 - **Ark Compass** - navigation instrument that reads resonance, routes, currents, and jump points instead of north.
 - **Void Phenomena** - the strange currents, reefs, lights, storms, and hazards encountered between worlds.
 
