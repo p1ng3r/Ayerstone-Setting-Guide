@@ -15,6 +15,8 @@ Civilization survives because ships can cross the Void. Those ships rely on Arke
 
 ## Public Understanding
 
+For a sailor’s introduction to the machinery, try [Sixteen Tales from the Engine Room](engine-tales.md). Ask three crews about the day a ship came down in the fish market and see how many claim they sang it home.
+
 Most citizens know only the basics: Arkengines move ships, aetherite powers them, Lifeveils keep people alive, and Ark Compasses help navigators survive the Void.
 
 Engineers know the truth is less comforting.

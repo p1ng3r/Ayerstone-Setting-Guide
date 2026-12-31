@@ -290,6 +290,8 @@ Massive engines for the largest vessels and platforms. They require extraordinar
 
 ## Famous Engine Names
 
+Read [Sixteen Tales from the Engine Room](engine-tales.md) for shipboard customs, yard stories and the marks crews leave on their engines.
+
 Some known or rumored engine designs include:
 
 - Emberwake Sparkdrive
